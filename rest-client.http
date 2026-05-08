@@ -1,0 +1,18 @@
+### Get all songs
+GET http://localhost:3000/songs
+
+### Get a single song
+GET http://localhost:3000/songs/1
+
+### Create a song
+POST http://localhost:3000/songs
+Content-Type: application/json
+
+{
+  "artist": ["sigla"],
+  "releaseDate": "2022-09-08",
+  "duration": "03:23"
+}
+
+### Update a song (Added the separator here)
+PUT http://localhost:3000/songs/1
